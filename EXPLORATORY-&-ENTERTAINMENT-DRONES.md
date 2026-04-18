@@ -1,1 +1,0 @@
-<img width="1024" height="1024" alt="technical line drawi" src="https://github.com/user-attachments/assets/f3905954-8bac-426d-b80b-608589847583" />
