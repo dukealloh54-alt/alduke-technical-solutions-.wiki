@@ -1,0 +1,1 @@
+Natural and intentional ways to exercise without stepping foot in a gym or buying any equipment. Leverage your daily ADLS for health benefits and a gratifying life. Buy this program for zero dollars.
