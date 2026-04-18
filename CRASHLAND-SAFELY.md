@@ -1,6 +1,10 @@
-Increase the survival chance of aircraft emergency landing by 66%.
 
-Float away in pod or  in a cocoon.
+FLOAT AWAY IN A POD OR COCOON AFTER A CRASH LANDING
+PERSONAL WATER SURVIVAL:Increases the survival chance of aircraft emergency landing by 66%.
+Compact Floatation + Signaling
+High Impact Safety 
+Modular Variant
+
 
 Aviation safety | Deployable landing‑assist systems | Passenger‑centric safety; modular concepts; regulatory‑aligned
 -- | -- | --
